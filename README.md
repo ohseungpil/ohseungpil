@@ -49,7 +49,7 @@ Since 2022, I've exhibited and demoed our products at our booth every year at th
 **🖥 Front-End**
 
 <details>
-<summary><picture><img align="middle" src="https://go-skill-icons.vercel.app/api/icons?i=js,ts,html,css,react,vue,nextjs,redux,zustand,reactquery,webpack,vite,storybook&theme=dark" alt="Front-End stack" /></picture></summary>
+<summary><picture><img align="middle" src="./assets/stack-frontend.svg" alt="Front-End stack" /></picture></summary>
 
 - JavaScript, TypeScript, HTML5, CSS
 - SPA development with React, Vue, Next.js
@@ -66,7 +66,7 @@ Since 2022, I've exhibited and demoed our products at our booth every year at th
 **🛠 Back-End**
 
 <details>
-<summary><picture><img align="middle" src="https://go-skill-icons.vercel.app/api/icons?i=java,spring,hibernate,querydsl&theme=dark" alt="Back-End stack" /></picture></summary>
+<summary><picture><img align="middle" src="./assets/stack-backend.svg" alt="Back-End stack" /></picture></summary>
 
 - Java (Spring Framework, Spring Boot)
 - Microservices Architecture (Spring Cloud, Eureka Service Discovery)
@@ -90,7 +90,7 @@ Since 2022, I've exhibited and demoed our products at our booth every year at th
 **🤖 AI**
 
 <details>
-<summary><picture><img align="middle" src="https://go-skill-icons.vercel.app/api/icons?i=claude,chatgpt,ollama,cursor&theme=dark" alt="AI stack" /></picture></summary>
+<summary><picture><img align="middle" src="./assets/stack-ai.svg" alt="AI stack" /></picture></summary>
 
 - AI-assisted development with coding agents — Claude (Claude Code), OpenAI (ChatGPT, Codex), Cursor
 - Local LLM experiments with Ollama (Gemma 4)
@@ -101,7 +101,7 @@ Since 2022, I've exhibited and demoed our products at our booth every year at th
 **🗄 Database**
 
 <details>
-<summary><picture><img align="middle" src="https://go-skill-icons.vercel.app/api/icons?i=postgres,oracle,mysql,sqlserver,redis&theme=dark" alt="Database stack" /></picture></summary>
+<summary><picture><img align="middle" src="./assets/stack-database.svg" alt="Database stack" /></picture></summary>
 
 - PostgreSQL, Oracle, MySQL, MSSQL, Redis
 - Index optimization, query tuning, ERD design
@@ -111,7 +111,7 @@ Since 2022, I've exhibited and demoed our products at our booth every year at th
 **⚙ DevOps**
 
 <details>
-<summary><picture><img align="middle" src="https://go-skill-icons.vercel.app/api/icons?i=git,jenkins,gitlab,aws&theme=dark" alt="DevOps stack" /></picture><picture><img align="middle" src="./assets/stack-tools.svg?v=3" alt="NAVER Cloud" /></picture></summary>
+<summary><picture><img align="middle" src="./assets/stack-devops.svg" alt="DevOps stack" /></picture><picture><img align="middle" src="./assets/stack-tools.svg?v=3" alt="NAVER Cloud" /></picture></summary>
 
 - CI/CD — Jenkins, GitLab CI, NAVER Cloud DevTools (SourceCommit/Build/Deploy/Pipeline)
 - Cloud — AWS, NAVER Cloud
