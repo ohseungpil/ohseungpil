@@ -20,6 +20,7 @@ Since 2022, I've exhibited and demoed our products at our booth every year at th
 - Started as a system engineer and grew into software — I understand both the infrastructure and the code.
 - Put business value and scalability ahead of any single technology.
 - Build for the long run with clean architecture, clean code and reusable components.
+- Design Micro Frontend (MFE) architecture with Webpack Module Federation to build modular, scalable front-end platforms.
 - Measure, then fix the root cause — recently cut Clex 2.0's front-end memory use by about half (−52%) by reworking how its micro-apps subscribe to state.
 - Use AI coding agents every day to move faster — while keeping engineering judgment in the loop.
 - Grow together as a team through shared knowledge, collaboration and always looking for a better way.
@@ -28,7 +29,7 @@ Since 2022, I've exhibited and demoed our products at our booth every year at th
 
 | Product | What it does | My role |
 | --- | --- | --- |
-| [**Clex 2.0**](https://clex.cloud/) | Omni-channel contact center CRM — voice, chat, email | Front-end Leader |
+| [**Clex 2.0**](https://clex.cloud/) | Omni-channel contact center CRM — voice, chat, email | Front-end Leader · MFE Architecture |
 | [**ArSee**](https://arsee.ai/) | Visual IVR — ARS menus, on screen | Project Leader · Full-stack Developer |
 | [**MoAI**](https://moai-note.ai/) | AI voice notes and meeting summaries | Front-end Leader |
 | [**RecSee AI**](https://recsee.net) | AI mobile cloud recording | Project Leader · Full-stack Developer |
